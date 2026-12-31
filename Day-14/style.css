@@ -1,0 +1,40 @@
+body {
+    height: 200vh;
+}
+
+.container {
+    width: 550px;
+    border: 2px solid black;
+    margin: 50px auto;
+    position: relative;
+}
+
+.box {
+    width: 150px;
+    height: 150px;
+}
+
+.purple {
+    background-color: purple;
+    position: relative;
+    left: 50px;
+    top: 20px;
+}
+
+.yellow {
+    background-color: yellow;
+    position: absolute;
+    right: 5px;
+    
+}
+
+.red {
+    background-color: red;
+    position: fixed;
+    top: 10px;
+}
+
+.orange {
+    background-color: orange;
+    position: sticky;
+}
