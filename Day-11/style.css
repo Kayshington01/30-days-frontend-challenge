@@ -1,0 +1,50 @@
+h1{
+    color: blueviolet;
+}
+.heading{
+    color: blue;
+}
+
+#title{
+    color: red;
+}
+
+.heading{
+    color: green;
+}
+
+.heading{
+    color: yellow;
+}
+
+body{
+    background-color: lightblue;
+    color: teal;
+    font-family: cursive;
+    border: 5px solid yellow;
+}
+
+p{
+    color: brown;
+    font-size: 20px;
+    font-family: sans-serif;
+}
+
+div.box{
+    background-color: lightgreen;
+    border: 2px solid brown;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 15px;
+
+}
+
+/*
+Specificity scores:
+1. h1 {0, 0, 1}
+2. .heading {0, 1, 0}
+3. #title {1, 0, 0}
+4. card {0, 1, 0}
+5. p {0, 0, 1}
+Specificity is calculated based on the number of ID selectors, class selectors, and element selectors in the selector. The higher the specificity score, the more specific the selector is, and it will override styles with lower specificity scores.
+*/
