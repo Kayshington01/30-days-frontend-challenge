@@ -1,0 +1,32 @@
+body {
+    font-family: Arial, sans-serif;
+}
+header {
+    background-color: blue; 
+    color: white;          
+    padding: 20px;
+    text-align: center;
+}
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.gallery .featured {
+    grid-column: span 2;
+}
+
+header.header {
+    background-color: blue !important;
+    color: white !important;
+    display: block;
+    min-height: 60px;
+}
